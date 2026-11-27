@@ -1,0 +1,6 @@
+{
+  "name": "Feedback Management System",
+  "description": "Full-stack Feedback Management System for collecting, organizing, and analyzing user ratings, comments, suggestions, and sentiment trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
